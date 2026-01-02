@@ -1,0 +1,20 @@
+{
+  "name": "contact-manager-server",
+  "version": "1.0.0",
+  "description": "this is backend for a contact manager app",
+  "license": "ISC",
+  "author": "aftab alam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev":  "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.1"
+  }
+}
